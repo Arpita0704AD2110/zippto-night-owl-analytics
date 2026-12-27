@@ -1,7 +1,17 @@
+# Virtual environment
 .venv/
+
+# Python cache files
 __pycache__/
 *.pyc
-.ipynb_checkpoints/
+
+# Testing and notebook cache
 .pytest_cache/
+.ipynb_checkpoints/
+
+# Credentials and secrets
 .env
-data/raw/
+.streamlit/secrets.toml
+
+# Generated order-level data
+data/processed/
