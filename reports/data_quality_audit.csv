@@ -1,0 +1,11 @@
+issue,rows_before,rows_affected,rows_after,fix
+City aliases/case/trailing spaces,340249,102359,340249,Normalize and validate against store master
+UTC raw timestamps,340249,102224,340249,Add 330 minutes before time classification
+Night/day labels changed by IST conversion,340249,17710,340249,Use normalized timestamps
+Launch boundary changed by IST conversion,340249,201,340249,Apply launch cutoff to corrected timestamps
+Duplicate order IDs (all),340249,3702,336547,1133 exact; 2569 non-identical; verify normalized business fields
+Unique test records,336547,900,335647,Exclude is_test; raw flagged=917
+Refund rows,335647,10005,325642,Link -R to original delivered ID; positive refund_amount
+Cancelled orders,325642,8661,316981,Exclude non-delivered orders
+Missing promo codes (raw),340249,280899,340249,NO_PROMO in delivered data; no row deletion
+Missing delivered minutes (raw),340249,18921,340249,Structural for cancelled/refund records; none missing in cleaned delivered data

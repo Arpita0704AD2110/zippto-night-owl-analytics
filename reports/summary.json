@@ -1,0 +1,24 @@
+{
+  "raw_rows": 340249,
+  "exact_duplicates": 1133,
+  "duplicate_ids": 3702,
+  "raw_utc_rows": 102224,
+  "city_rows_fixed": 102359,
+  "night_class_changed": 17710,
+  "raw_test_rows": 917,
+  "unique_tests": 900,
+  "refund_rows": 10005,
+  "cancelled": 8661,
+  "delivered_orders": 316981,
+  "post_launch_orders": 173726,
+  "store_nights": 896,
+  "empty_store_nights": 0,
+  "fixed_cost": 2060800.0,
+  "novelty_change": {
+    "difference": -0.01192104532816175,
+    "ci_low": -0.015926459522658167,
+    "ci_high": -0.007915631133665332,
+    "p_value": 5.468360171482322e-09
+  },
+  "forecast_holdout_mae": 79.0
+}

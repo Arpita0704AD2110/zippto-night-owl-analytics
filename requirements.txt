@@ -1,9 +1,11 @@
-pandas
-numpy
+
 matplotlib
 seaborn
-plotly
-scipy
 statsmodels
-streamlit
-pytest
+
+pandas>=2.2,<3
+numpy>=1.26,<3
+scipy>=1.11,<2
+streamlit>=1.40,<2
+reportlab>=4,<5
+pytest>=8,<9

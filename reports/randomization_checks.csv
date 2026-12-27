@@ -1,0 +1,4 @@
+check,free_delivery,control,p_value,method
+Sample ratio mismatch (50/50),21098.0,20902.0,0.33887923920748797,Chi-square count test
+City distribution,21098.0,20902.0,0.49248947810412347,Chi-square contingency test
+Pre-launch orders/user,3.40757417764717,3.4141230504257964,0.8256813902954209,Welch test; SMD=-0.0021
